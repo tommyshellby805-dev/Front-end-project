@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional Web Developer specializing in modern, responsive websites with dark mode functionality">
+  <meta name="keywords" content="web developer, portfolio, responsive design, dark mode, JavaScript, React">
+  <meta name="author" content="NextUI">
+  <title>NextUI | Modern Web Developer & UI Specialist</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="#home" class="logo">Next<span>UI</span></a>
+  <ul class="nav-links" id="navMenu">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-controls">
+    <button class="toggle-btn" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge">Available for Freelance</div>
+    <h1>Creating Digital Experiences with <span></span></h1>
+    <p class="hero-description">I specialize in building modern, responsive, and high-performance web applications that deliver exceptional user experiences across all devices.</p>
+    <div class="hero-buttons">
+      <button class="cta-btn primary-btn">View My Work</button>
+      <button class="cta-btn secondary-btn">
+        <i class="fas fa-paper-plane"></i>
+        Let's Talk
+      </button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-number" data-target="50">0</div>
+        <div class="stat-label">Projects Done</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="3">0</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="100">0</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">What I Do</h2>
+      <p class="section-subtitle">I offer comprehensive web development services to bring your ideas to life</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <h3>Web Development</h3>
+        <p>Custom websites and web applications built with modern technologies and best practices.</p>
+        <ul class="service-features">
+          <li>Responsive Design</li>
+          <li>Performance Optimization</li>
+          <li>Clean Code</li>
+        </ul>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-palette"></i>
+        </div>
+        <h3>UI/UX Design</h3>
+        <p>User-centered designs that are both beautiful and functional, ensuring great user experiences.</p>
+        <ul class="service-features">
+          <li>User Research</li>
+          <li>Wireframing</li>
+          <li>Prototyping</li>
+        </ul>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <h3>Responsive Design</h3>
+        <p>Websites that look and work perfectly on all devices, from desktop to mobile.</p>
+        <ul class="service-features">
+          <li>Mobile-First</li>
+          <li>Cross-Browser</li>
+          <li>Touch-Friendly</li>
+        </ul>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-rocket"></i>
+        </div>
+        <h3>Performance</h3>
+        <p>Lightning-fast websites with optimized loading times and smooth interactions.</p>
+        <ul class="service-features">
+          <li>Speed Optimization</li>
+          <li>SEO Friendly</li>
+          <li>Best Practices</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-text">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-description">
+          I'm a passionate web developer with over 3 years of experience creating digital solutions. 
+          I love turning complex problems into simple, beautiful designs.
+        </p>
+        <p class="about-description">
+          When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, 
+          or sharing knowledge with the developer community.
+        </p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="stat-value">50+</div>
+            <div class="stat-name">Projects Completed</div>
+          </div>
+          <div class="about-stat">
+            <div class="stat-value">100%</div>
+            <div class="stat-name">Client Satisfaction</div>
+          </div>
+          <div class="about-stat">
+            <div class="stat-value">3+</div>
+            <div class="stat-name">Years Experience</div>
+          </div>
+        </div>
+        <button class="cta-btn primary-btn">
+          <i class="fas fa-download"></i>
+          Download CV
+        </button>
+      </div>
+      <div class="about-image">
+       <div class="image-placeholder">
+        <img src="./WhatsApp Image 2025-11-15 at 21.50.29_ee214259.jpg" style="width: 320px; border-radius: 20px; ">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="skills-section" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">My Skills</h2>
+      <p class="section-subtitle">Technologies and tools I work with</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">HTML/CSS</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="95"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">JavaScript</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">React</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">TypeScript</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>Backend</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">Node.js</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="75"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Python</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="70"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">MongoDB</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="75"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">PostgreSQL</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="70"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Some of my recent work that I'm proud of</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <div class="image-placeholder">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="#" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>E-Commerce Platform</h3>
+          <p>A modern e-commerce solution with shopping cart, payment integration, and admin dashboard.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <div class="image-placeholder">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="#" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Analytics Dashboard</h3>
+          <p>Real-time analytics dashboard with interactive charts, data visualization, and reporting.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Vue.js</span>
+            <span class="tech-tag">D3.js</span>
+            <span class="tech-tag">Firebase</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <div class="image-placeholder">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="#" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Task Management App</h3>
+          <p>Productivity app with task management, team collaboration, and progress tracking features.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React Native</span>
+            <span class="tech-tag">GraphQL</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Client Testimonials</h2>
+      <p class="section-subtitle">What my clients say about working with me</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            "Working with NextUI was an absolute pleasure. They delivered beyond our expectations and the website has significantly improved our conversion rates."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="author-info">
+              <h4>Sarah Johnson</h4>
+              <p>CEO, TechStart Inc</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            "Professional, skilled, and great communication. The project was delivered on time and the code quality was exceptional."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="author-info">
+              <h4>Michael Chen</h4>
+              <p>Product Manager, InnovateCo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            "NextUI transformed our outdated website into a modern, responsive platform. Their attention to detail and user experience is remarkable."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="author-info">
+              <h4>Emily Davis</h4>
+              <p>Marketing Director, BrandWorks</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-content">
+      <div class="contact-info">
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="contact-description">
+          Have a project in mind? I'd love to hear about it. Let's create something amazing together.
+        </p>
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="method-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="method-info">
+              <h4>Email</h4>
+              <p>ZararWajid805@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="method-info">
+              <h4>Phone</h4>
+              <p>+92 3340471749</p>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="method-info">
+              <h4>Location</h4>
+              <p>Islamabad, Pak</p>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fab fa-dribbble"></i>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="Enter your full name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="Enter your email address">
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required placeholder="What is this regarding?">
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button type="submit" class="cta-btn primary-btn full-width">
+          <i class="fas fa-paper-plane"></i>
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <a href="#home" class="logo">Next<span>UI</span></a>
+        <p>Creating beautiful, functional, and user-centered digital experiences.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <a href="#">Web Development</a>
+          <a href="#">UI/UX Design</a>
+          <a href="#">Consulting</a>
+          <a href="#">Maintenance</a>
+        </div>
+        <div class="footer-column">
+          <h4>Connect</h4>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+          <a href="#">Dribbble</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 NextUI. All rights reserved.</p>
+      <p>Built with <i class="fas fa-heart"></i> and modern web technologies</p>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<button id="backToTop" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
